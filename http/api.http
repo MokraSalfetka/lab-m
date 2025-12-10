@@ -1,0 +1,54 @@
+### GET list of tasks
+GET {{baseUrl}}/id=b9fa
+Accept: application/json
+
+### GET list of non-comleted tasks
+GET {{baseUrl}}/?completed=false
+Accept: application/json
+
+### GET list of comleted tasks
+GET {{baseUrl}}/?completed=true
+Accept: application/json
+
+### GET list of archived tasks
+GET {{baseUrl}}/?archived=false
+Accept: application/json
+
+### GET list of tasks sorted by ID ASC
+GET {{baseUrl}}/?_sort=id&_order=asc
+Accept: application/json
+
+### GET list of tasks sorted by ID DESC
+GET {{baseUrl}}/?_sort=id&_order=desc
+Accept: application/json
+
+### GET single task
+GET {{baseUrl}}/1
+Accept: application/json
+
+### POST new task
+POST {{baseUrl}}/
+Content-Type: application/json
+
+{
+  "id": "3",
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": false,
+  "archived": false
+}
+
+### PUT update task
+PUT {{baseUrl}}/b9fa
+Content-Type: application/json
+
+{
+  "title": "testowy kolega put",
+  "deadline": "2025-01-01",
+  "completed": true,
+  "archived": false
+}
+
+### DELETE task
+DELETE {{baseUrl}}/3
+Content-Type: application/json

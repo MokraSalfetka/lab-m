@@ -1,1 +1,53 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=53699");
+  font-family: 'times New Roman', Times, serif;
+  font-size: 18px;
+  width: 100%;
+}
+
+header
+{
+  background-color: cornflowerblue;
+  color: white;
+  text-align: left;
+  text-transform: none;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  justify-content: left;
+  justify-items: center;
+
+  text-shadow: 2px 4px 5px black;
+}
+
+.router-outlet
+{
+  margin: 10px;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  justify-content: left;
+  justify-items: center;
+  border: 1px solid black;
+  color: black;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+footer
+{
+  background-color: forestgreen;
+  color: black;
+  text-align: left;
+  text-transform: none;
+  margin: 10px;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  justify-content: left;
+  justify-items: left;
+  text-shadow: 2px 2px 5px white;
+}
+
+
+
