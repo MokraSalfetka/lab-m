@@ -1,10 +1,3 @@
-body {
-  background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=53699");
-  font-family: 'times New Roman', Times, serif;
-  font-size: 18px;
-  width: 100%;
-}
-
 header
 {
   background-color: cornflowerblue;
@@ -51,3 +44,6 @@ footer
 
 
 
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

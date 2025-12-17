@@ -1,8 +1,25 @@
 <header><h1>Backend-Based Task Manager</h1></header>
-<nav>
-  <a routerLink="/tasks" routerLinkActive="active">Tasks</a>
-  <a routerLink="/archive" routerLinkActive="active">Archive</a>
-</nav>
+<mat-toolbar color="primary">
+  <span class="app-title">Task Manager</span>
+
+  <span class="spacer"></span>
+
+  <a
+    matButton
+    routerLink="/tasks"
+    routerLinkActive="active-link"
+  >
+    Tasks
+  </a>
+
+  <a
+    matButton
+    routerLink="/archive"
+    routerLinkActive="active-link"
+  >
+    Archive
+  </a>
+</mat-toolbar>
 
 <main class="router-outlet">
   <router-outlet></router-outlet>

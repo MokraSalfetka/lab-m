@@ -15,18 +15,11 @@
       "archived": false
     },
     {
-      "title": "testowy kolega put",
-      "deadline": "2025-01-01",
+      "id": "0181",
+      "title": "test archived",
+      "deadline": "2025-12-18",
       "completed": true,
-      "archived": true,
-      "id": "b9fa"
-    },
-    {
-      "id": "3",
-      "title": "First Task",
-      "deadline": "2030-01-01",
-      "completed": false,
-      "archived": false
+      "archived": true
     }
   ]
 }

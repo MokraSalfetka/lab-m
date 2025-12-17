@@ -1,11 +1,21 @@
 import { Component, OnInit } from '@angular/core';
 import { TasksService } from '../tasks';
 import { Task } from '../task';
+import { MatButtonModule } from '@angular/material/button';
+import { MatCardModule } from '@angular/material/card';
+import { MatCheckboxModule } from '@angular/material/checkbox';
+import {DatePipe} from '@angular/common';
 
 @Component({
   selector: 'app-archive',
   templateUrl: './archive.html',
-  styleUrls: ['./archive.css']
+  styleUrls: ['./archive.css'],
+  imports: [
+    MatButtonModule,
+    MatCardModule,
+    MatCheckboxModule,
+    DatePipe
+  ]
 })
 export class Archive implements OnInit {
 
