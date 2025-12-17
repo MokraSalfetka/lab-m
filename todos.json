@@ -1,31 +1,17 @@
 {
   "todos": [
     {
-      "id": "1",
+      "id": 1,
       "title": "Hello World",
       "deadline": "1900-01-01",
       "completed": false,
       "archived": false
     },
     {
-      "id": "2",
+      "id": 2,
       "title": "Hello Again World",
       "deadline": "2000-01-01",
-      "completed": false,
-      "archived": false
-    },
-    {
-      "title": "testowy kolega put",
-      "deadline": "2025-01-01",
       "completed": true,
-      "archived": true,
-      "id": "b9fa"
-    },
-    {
-      "id": "3",
-      "title": "First Task",
-      "deadline": "2030-01-01",
-      "completed": false,
       "archived": false
     }
   ]
